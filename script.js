@@ -89,3 +89,5 @@ prevBtn.addEventListener("click", prevSong);
 shuffleBtn.addEventListener("click", toggleShuffle);
 repeatBtn.addEventListener("click", toggleRepeat);
 loadSong(currentIndex);
+
+//Changes made in AkashTemp branch
